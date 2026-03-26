@@ -1,0 +1,6 @@
+Product,Stock_Quantity,Reorder_Level,Expiration_Days,Unit_Price,Daily_Sales
+Spinach,50,30,2,40,20
+Tomatoes,100,50,3,60,30
+Bananas,80,40,2,20,25
+Potatoes,200,100,5,30,40
+Cabbage,60,30,3,35,15
